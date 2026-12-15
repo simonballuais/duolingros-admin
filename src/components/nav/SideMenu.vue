@@ -126,7 +126,7 @@ export default {
 .sidebar-sticky
   position: relative
   top: 0
-  height: calc(100vh - 48 px)
+  height: calc(100vh - 48px)
   padding-top: .5rem
   overflow-x: hidden
   overflow-y: auto

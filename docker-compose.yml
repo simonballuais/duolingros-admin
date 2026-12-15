@@ -1,0 +1,12 @@
+name: duolingros-admin
+
+services:
+  admin:
+    build:
+      context: .
+      args:
+        # URL of the API as reached by the browser (see duolingros/docker-compose.yml)
+        VUE_APP_BASE_API_URL: ${API_URL:-http://localhost:8000/api/}
+    restart: unless-stopped
+    ports:
+      - "${ADMIN_PORT:-8081}:80"

@@ -17,7 +17,7 @@ const urls = {
 }
 
 const axiosConfigured = axios.create({
-    baseURL: 'http://pp-api.coincoin.me/api/',
+    baseURL: process.env.VUE_APP_BASE_API_URL || 'http://pp-api.coincoin.me/api/',
 });
 
 axiosConfigured.defaults.headers.common['Accept'] = 'application/json'
